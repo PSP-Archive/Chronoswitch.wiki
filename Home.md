@@ -2,6 +2,7 @@
 
 ## Prerequisites 
 * Download the [latest release](https://github.com/PSP-Archive/ChronoSwitch/releases/latest/download/ChronoSwitch.zip)
+* Current Firmware is 6.31 or higher.
 
 ## Setup
 * From the Zip file drag & drop the `PSP` folder on your Memory Stick/Internal Storage. Merge if prompted.
